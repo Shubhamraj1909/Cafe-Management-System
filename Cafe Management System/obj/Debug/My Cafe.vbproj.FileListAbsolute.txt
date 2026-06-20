@@ -1,0 +1,17 @@
+F:\Vb.Net Programs\My Cafe\My Cafe\bin\Debug\My Cafe.exe.config
+F:\Vb.Net Programs\My Cafe\My Cafe\bin\Debug\My Cafe.exe
+F:\Vb.Net Programs\My Cafe\My Cafe\bin\Debug\My Cafe.pdb
+F:\Vb.Net Programs\My Cafe\My Cafe\bin\Debug\My Cafe.xml
+F:\Vb.Net Programs\My Cafe\My Cafe\obj\Debug\My_Cafe.Items.resources
+F:\Vb.Net Programs\My Cafe\My Cafe\obj\Debug\My_Cafe.Resources.resources
+F:\Vb.Net Programs\My Cafe\My Cafe\obj\Debug\My Cafe.vbproj.GenerateResource.cache
+F:\Vb.Net Programs\My Cafe\My Cafe\obj\Debug\My Cafe.vbproj.CoreCompileInputs.cache
+F:\Vb.Net Programs\My Cafe\My Cafe\obj\Debug\My Cafe.exe
+F:\Vb.Net Programs\My Cafe\My Cafe\obj\Debug\My Cafe.xml
+F:\Vb.Net Programs\My Cafe\My Cafe\obj\Debug\My Cafe.pdb
+F:\Vb.Net Programs\My Cafe\My Cafe\obj\Debug\My_Cafe.Login.resources
+F:\Vb.Net Programs\My Cafe\My Cafe\obj\Debug\My_Cafe.Orders.resources
+F:\Vb.Net Programs\My Cafe\My Cafe\obj\Debug\My_Cafe.ViewOrder.resources
+F:\Vb.Net Programs\My Cafe\My Cafe\bin\Debug\Guna.UI.dll
+F:\Vb.Net Programs\My Cafe\My Cafe\obj\Debug\My Cafe.vbproj.CopyComplete
+F:\Vb.Net Programs\My Cafe\My Cafe\obj\Debug\My_Cafe.Form1.resources
